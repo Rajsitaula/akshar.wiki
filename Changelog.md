@@ -9,17 +9,17 @@ All notable changes to **Akshar (अक्षर)** are tracked canonically in [
 <!-- AKSHAR:GENERATED:START id="changelog-recent" -->
 ### [Unreleased]
 
-- Built reproducible, license-audited dictionary pipeline (`tools/dict-pipeline/`) generating **50,000-word Nepali** (`ne_NP/akshar_ne_v1.tsv`, LibreOffice/MPP, LGPL-2.1) and **58,000-word English** (`en_US/akshar_en_v1.tsv`, SCOWL, Permissive) dictionaries with SHA-256 `PROVENANCE.json`, bundled notices, AboutLibraries entries, and `--extra-nepali`/`--extra-bigrams`/`--blocklist` flags for future curated imports.
-- Replaced unattributed upstream `app/src/main/assets/ime/dict/data.json` with SCOWL-derived JSON.
-- Upgraded `:core:nepali-linguistics` with `XCFramework("NepaliLinguisticsKit")` (`iosX64`, `iosArm64`, `iosSimulatorArm64`), `AksharDictionaryLoader`, binary-search sorted prefix indices, `UserLexiconOverlay` (personal words, shortcuts, blocklist, private-session-safe rejection learning), `EnglishWordEngine`, conservative `NepaliAutocorrectEngine`, `BikramSambatCalendar` (1970–2100 BS), clean-room `PreetiUnicodeConverter`, and `NepaliSnippets`.
-- Added `-Pakshar.kmpOnly=true` in `settings.gradle.kts` and a `macos-latest` GitHub Actions job compiling `iosArm64`, running `iosSimulatorArm64Test`, and linking `NepaliLinguisticsKit`.
-- Replaced the bottom-row monochrome Globe icon with Akshar's **Flag Language Switch button** (`🇳🇵` Traditional Bakaman/Preeti, `🇺🇸→🇳🇵` Romanized Nepali, `🇳🇵अ` Direct Nepali Alphabet, `🇺🇸` English QWERTY) that 1-tap cycles Akshar layouts and long-press opens Akshar's flag-labeled Subtype Picker, while long-pressing Spacebar opens Android's System Keyboard Picker (`SHOW_INPUT_METHOD_PICKER`). Distinguished Spacebar labels across all Nepali modes (`AksharSubtypeDisplay`).
-- Wired `AksharLinguisticsStore`, `NepaliRomanizedProvider`, `NepaliDevanagariProvider`, and `LatinLanguageProvider` to the expanded 50k Nepali & 58k English engines plus live-synced Room/System Personal Dictionary (`DictionaryManager`, `UserDictionary`, `UserDictionaryScreen`).
-- Implemented race-free 1-tap Backspace correction/transliteration undo (`EditorInstance.tryRevertLastCommittedCandidate`, `AbstractEditorInstance.replaceTextBeforeCursor`), reverted-word auto-commit suppression, and real `prefs.correction.autoCorrect` toggle (replacing upstream's placeholder toast).
-- Implemented flavor-isolated **Voice Typing** (`VoiceInputPanel`, `VoiceInputController`, `VoicePermissionActivity`; `RECORD_AUDIO` declared exclusively in `app/src/full/AndroidManifest.xml`, blocked in password fields, strict-offline notice + system voice handoff in `offline`).
-- Implemented 100% offline pure-Kotlin **Handwriting Recognition** (`HandwritingInputPanel`, `StrokeTemplateHandwritingRecognizer` + tests).
-- Implemented Devanagari akshara-safe **Text Editing Panel** (`TextEditingPanel`) and **Nepali Utilities Panel** (`NepaliUtilitiesPanel`: Bikram Sambat date picker, Nepali snippets, `१२३↔123` numeral converter, clean-room Preeti↔Unicode converter).
-- *…and 9 additional entries in [`CHANGELOG.md`](https://github.com/Rajsitaula/akshar/blob/main/CHANGELOG.md).*
+- **Akshar Engine (`:core:nepali-linguistics`, refs #12, #13, #14):**
+- Added dual-path `x -> छ` Nepali chat vs Sanskrit `क्ष` phonetic lookup and context-sensitive `PhoneticSyllableLattice` (including `ae`/`ao`/`ia`/`iu`/`ui`/`eo`/`oe` digraphs and Nepali nasalized vowel endings).
+- Implemented `NepaliMorphologyEngine` for single/chained nominal vibhakti (`-ko`, `-le`, `-lai`, `-ma`, `-bata`, `-sanga`, `-haru`, `-harulai`, etc.) and productive verb inflections, wired into both `RomanizedNepaliTransliterator` and `NepaliAutocorrectEngine.isValidWord()` to protect valid inflected words from false autocorrection.
+- Added `LexiconTrigrams` (171 trigrams), expanded `LexiconBigrams` (239 bigrams), 2-word trigram context support across transliteration/prediction/autocorrection, and private-session-safe local user bigram learning (`UserLexiconOverlay.recordCommittedBigram`).
+- Improved `NepaliAutocorrectEngine` typo recall with lower Devanagari virama (`0.45`) and nasal (`0.55`) edit costs plus single-step visual/phonetic conjunct rewrites (`ध↔द्य`, `द↔द्व`, `त↔त्त`, `क↔क्क`, `छ↔क्ष`, `ग्य↔ज्ञ`) while preserving `0.00%` False Autocorrection Rate.
+- **Akshar Benchmark (`:core:nepali-linguistics:runBenchmark`, `benchmarks/`, refs #26):**
+- Implemented JVM benchmark CLI executing `:core:nepali-linguistics` directly against `benchmarks/datasets/` with real 50k Nepali + 58k English dictionaries, cold-start/latency/heap metrics, Top-5 accuracy, and automated CI summary reporting.
+- **Android Keyboard UX & Expressive Features (`app/`, refs #16, #17, #19, #20, #21):**
+- Polished candidate strip visual hierarchy, narrow-screen clipping protection, interactive Smartbar 1-tap Undo chip, and bilingual TalkBack accessibility labels.
+- Enabled English + Romanized Nepali swipe/gesture typing routing (`AksharSwipeTypingPolicy`) with automatic swipe suppression on Traditional Bakaman, Preeti Half-Shift, and Direct Alphabet layouts.
+- *…and 26 additional entries in [`CHANGELOG.md`](https://github.com/Rajsitaula/akshar/blob/main/CHANGELOG.md).*
 
 ### [0.1.0-alpha.1] - 2026-12-19
 
