@@ -22,7 +22,7 @@ A Nepali keyboard succeeds or fails on **Devanagari Unicode correctness, Bakaman
 | Project Automation Tests | [`scripts/project`](https://github.com/Rajsitaula/akshar/tree/main/scripts/project) | 1 | 23 | `python3 -B -m unittest -v scripts/project/test_project_automation.py` |
 | **Total** | - | **36** | **322** | See [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
 
-*Latest completed `Akshar CI` run on `main`: [`failure`](https://github.com/Rajsitaula/akshar/actions/runs/50478968589) at commit `6f176ee8` (2026-12-19).*
+*Latest completed `Akshar CI` run on `main`: [`failure`](https://github.com/Rajsitaula/akshar/actions/runs/50481028912) at commit `f315b6a8` (2026-12-19).*
 <!-- AKSHAR:GENERATED:END id="test-suites" -->
 
 ---
