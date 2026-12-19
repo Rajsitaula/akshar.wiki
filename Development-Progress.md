@@ -31,7 +31,7 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | **Corpus Human-Verified Nepali Words** | 0 / 100,000 target (imported: 50,000) | [`corpus/manifests/catalog.json`](https://github.com/Rajsitaula/akshar/blob/main/corpus/manifests/catalog.json) |
 | **Benchmark Seed Dataset** | 215 / 5,000 target (`seed-v1`, provisional awaiting linguist review) | [`benchmarks/datasets/MANIFEST.json`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/datasets/MANIFEST.json) |
 | **Automated Tests** | 45 test files (395 test cases) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Last Completed `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50496785078) at `89a96201` (2026-12-19) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Last Completed `Akshar CI` (`main`)** | [`failure`](https://github.com/Rajsitaula/akshar/actions/runs/50498425698) at `90fbbecc` (2026-12-19) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
 | **Tracked Open Issues** | 38 open (7 `release-blocker`, 2 `good first issue`, 3 `help wanted`) | [GitHub Issues](https://github.com/Rajsitaula/akshar/issues) |
 | **Central GitHub Project** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 38 enrolled items) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
 
@@ -88,7 +88,7 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 ## Key Epistemic Disclosures
 
 1. **Dictionaries & Lexicon Provenance:**
-   - An owner-supplied Nepali headword dataset (`sabdakosh.json`) has been processed locally under gitignored `local-datasets/` for evaluation and remains quarantined outside public Git and public APKs until redistribution rights are confirmed.
+   - A locally evaluated headword-only extraction from `sabdakosh.json` (`bikashpadhikari/nepali-brihat-sabdakosh-json` / Nepal Academy's *Nepali Brihat Sabdakosh*, extracted from a third-party Android app; MIT covers code only, dictionary data license unknown) is preserved locally under `.gitignore`d `local-datasets/` (`redistribution_confirmed: false`) and blocked from public Git/APKs pending written permission from Nepal Academy or legal clearance ([`docs/legal/SABDAKOSH_PROVENANCE_AND_LEGAL_ANALYSIS.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/legal/SABDAKOSH_PROVENANCE_AND_LEGAL_ANALYSIS.md)).
    - The built-in starter fallback lexicon (`akshar-starter-lexicon-v1`) is **provisional / generated** (`generated` tier).
    - The bundled public 50,000-word Nepali (`mpp-ne-np-v1`, LGPL-2.1-only, compiled to `akshar_ne_v1.akd`) and 58,000-word English (`scowl-en-us-v1`, SCOWL Permissive) dictionaries are **imported** third-party datasets carrying `"provisional_frequencies": true` until calibrated with open/verified corpora.
 2. **Benchmarks & Google Gboard Comparisons:**
