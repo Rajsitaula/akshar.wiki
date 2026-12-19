@@ -19,7 +19,7 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 | **Current Version** | `0.2.0-alpha.1` (versionCode `2`, Early Alpha - not yet production-ready) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Latest Published Release** | [`v0.2.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.2.0-alpha.1) (2026-12-19, 3 verified asset(s)) | [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) |
 | **Latest `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50464879150) at `458c02ac` (2026-12-19) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **GitHub Project Board** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 0 tracked item(s)) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
+| **GitHub Project Board** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 38 tracked item(s)) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
 | **Application ID** | `org.akshar.keyboard` (`.debug` suffix on debug builds) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Android Support** | Android 8.0+ (`minSdk` `26`, `targetSdk` `36`, `compileSdk` `36`) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Strict Offline Permissions** | Zero `INTERNET`, zero `RECORD_AUDIO` (`2` manifest permissions) | [`app/src/main/AndroidManifest.xml`](https://github.com/Rajsitaula/akshar/blob/main/app/src/main/AndroidManifest.xml) |
@@ -27,7 +27,7 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 | **Shared KMP Engine API** | 19 public declarations (`JVM` + `NepaliLinguisticsKit` XCFramework) | [`core/nepali-linguistics/build.gradle.kts`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/build.gradle.kts) |
 | **Benchmark Seed Suite** | 215 provisional seed items (target: 5,000) | [`benchmarks/datasets/MANIFEST.json`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/datasets/MANIFEST.json) |
 | **Automated Test Suites** | 29 test files (265 test cases across KMP, Android, Python, Website) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Source Snapshot** | Commit `78907bee` (2026-12-19) | [78907bee](https://github.com/Rajsitaula/akshar/commit/78907bee52b77dfc6f2dfa31f5b79c0cda6d220f) |
+| **Source Snapshot** | Commit `9961aaf5` (2026-12-19) | [9961aaf5](https://github.com/Rajsitaula/akshar/commit/9961aaf5a6e809df1a6bd0724e6620af48272cde) |
 <!-- AKSHAR:GENERATED:END id="home-status" -->
 
 ---
@@ -126,7 +126,7 @@ Everyone who cares about Nepali language technology is welcome - programming exp
 - **Nepali speakers, teachers, writers & Bakaman typists:** Test Android Alpha builds, report layout ergonomics or transliteration feedback, and help verify Nepali vocabulary. See **[Linguistic Contributions](Linguistic-Contributions)** ([नेपालीमा](Linguistic-Contributions-ne)).
 - **Developers, designers & security reviewers:** Contribute to Android, KMP Engine, iOS/Swift, Corpus tooling, Benchmark, Website/Lab, themes, or Nepali translations. See **[Contributing](Contributing)**.
 - **Join the conversation & track progress:**
-  - **[GitHub Milestones](https://github.com/Rajsitaula/akshar/milestones)** & **[GitHub Projects](https://github.com/Rajsitaula/akshar/projects)** - Tracked milestones, epics, and contributor-ready issues
+  - **[GitHub Project Board](https://github.com/users/Rajsitaula/projects/1)** & **[GitHub Milestones](https://github.com/Rajsitaula/akshar/milestones)** - Tracked milestones, epics, and contributor-ready issues
   - **[GitHub Discussions](https://github.com/Rajsitaula/akshar/discussions)** - Questions, ideas, and community feedback
   - **[GitHub Issues](https://github.com/Rajsitaula/akshar/issues/new/choose)** - Structured bug reports for Bakaman, Romanized transliteration, crashes, or feature requests
   - **[GitHub Security Advisories](https://github.com/Rajsitaula/akshar/security/advisories/new)** - Private reporting for security or privacy issues
