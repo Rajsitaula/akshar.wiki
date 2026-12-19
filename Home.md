@@ -16,9 +16,9 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 <!-- AKSHAR:GENERATED:START id="home-status" -->
 | Metric | Current Verified Value | Source |
 | :--- | :--- | :--- |
-| **Current Version** | `0.3.0-alpha.1` (versionCode `3`, Early Alpha - not yet production-ready) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
-| **Latest Published Release** | [`v0.3.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.3.0-alpha.1) (2026-12-19, 3 verified asset(s)) | [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) |
-| **Latest `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50485774517) at `76c265db` (2026-12-19) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Current Version** | `0.4.0-alpha.1` (versionCode `4`, Early Alpha - not yet production-ready) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
+| **Latest Published Release** | [`v0.4.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.4.0-alpha.1) (2026-12-19, 3 verified asset(s)) | [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) |
+| **Latest `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50493439657) at `1e04f3cd` (2026-12-19) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
 | **GitHub Project Board** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 38 tracked item(s)) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
 | **Application ID** | `org.akshar.keyboard` (`.debug` suffix on debug builds) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Android Support** | Android 8.0+ (`minSdk` `26`, `targetSdk` `36`, `compileSdk` `36`) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
@@ -27,18 +27,18 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 | **Shared KMP Engine API** | 21 public declarations (`JVM` + `NepaliLinguisticsKit` XCFramework) | [`core/nepali-linguistics/build.gradle.kts`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/build.gradle.kts) |
 | **Benchmark Seed Suite** | 215 provisional seed items (target: 5,000) | [`benchmarks/datasets/MANIFEST.json`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/datasets/MANIFEST.json) |
 | **Automated Test Suites** | 40 test files (363 test cases across KMP, Android, Python, Website) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Source Snapshot** | Commit `0ec8ddf5` (2026-12-19) | [0ec8ddf5](https://github.com/Rajsitaula/akshar/commit/0ec8ddf553752949c04e526099d89df5765a4dda) |
+| **Source Snapshot** | Commit `07d813ec` (2026-12-19) | [07d813ec](https://github.com/Rajsitaula/akshar/commit/07d813ec1ef34615f6e1bae8696d09f90526daff) |
 <!-- AKSHAR:GENERATED:END id="home-status" -->
 
 ---
 
 ## Download Android Alpha
 
-Download the verified `v0.3.0-alpha.1` pre-release directly from GitHub Releases (no account or login required):
+Download the verified `v0.4.0-alpha.1` pre-release directly from GitHub Releases (no account or login required):
 
-- **[Strict Offline Edition (`akshar-v0.3.0-alpha.1-offline-debug.apk`)](https://github.com/Rajsitaula/akshar/releases/download/v0.3.0-alpha.1/akshar-v0.3.0-alpha.1-offline-debug.apk)** - *Recommended:* CI-verified zero `INTERNET` and zero `RECORD_AUDIO` permissions.
-- **[Full Edition (`akshar-v0.3.0-alpha.1-full-debug.apk`)](https://github.com/Rajsitaula/akshar/releases/download/v0.3.0-alpha.1/akshar-v0.3.0-alpha.1-full-debug.apk)** - Includes optional opt-in features such as Voice Typing (`RECORD_AUDIO` isolated strictly to `full`).
-- **[Release Notes & `SHA256SUMS.txt`](https://github.com/Rajsitaula/akshar/releases/tag/v0.3.0-alpha.1)** | **[All GitHub Releases](https://github.com/Rajsitaula/akshar/releases)**
+- **[Strict Offline Edition (`akshar-v0.4.0-alpha.1-offline-debug.apk`)](https://github.com/Rajsitaula/akshar/releases/download/v0.4.0-alpha.1/akshar-v0.4.0-alpha.1-offline-debug.apk)** - *Recommended:* CI-verified zero `INTERNET` and zero `RECORD_AUDIO` permissions.
+- **[Full Edition (`akshar-v0.4.0-alpha.1-full-debug.apk`)](https://github.com/Rajsitaula/akshar/releases/download/v0.4.0-alpha.1/akshar-v0.4.0-alpha.1-full-debug.apk)** - Includes optional opt-in features such as Voice Typing (`RECORD_AUDIO` isolated strictly to `full`).
+- **[Release Notes & `SHA256SUMS.txt`](https://github.com/Rajsitaula/akshar/releases/tag/v0.4.0-alpha.1)** | **[All GitHub Releases](https://github.com/Rajsitaula/akshar/releases)**
 
 Need step-by-step install instructions? Read **[Installation](Installation)** and **[Getting Started](Getting-Started)**.
 
