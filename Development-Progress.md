@@ -32,7 +32,24 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | **Benchmark Seed Dataset** | 215 / 5,000 target (`seed-v1`, provisional awaiting linguist review) | [`benchmarks/datasets/MANIFEST.json`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/datasets/MANIFEST.json) |
 | **Automated Tests** | 29 test files (265 test cases) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
 | **Last Completed `Akshar CI` (`main`)** | [`failure`](https://github.com/Rajsitaula/akshar/actions/runs/50464582045) at `017e5f4a` (2026-12-19) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Tracked Open Issues** | 0 open (0 `release-blocker`, 0 `good first issue`, 0 `help wanted`) | [GitHub Issues](https://github.com/Rajsitaula/akshar/issues) |
+| **Tracked Open Issues** | 38 open (7 `release-blocker`, 2 `good first issue`, 3 `help wanted`) | [GitHub Issues](https://github.com/Rajsitaula/akshar/issues) |
+
+### GitHub Milestones Snapshot
+
+| Milestone | State | Open | Closed | Tracked Progress |
+| :--- | :--- | ---: | ---: | ---: |
+| [Milestone 1 - Android Alpha Foundation (v0.1.0)](https://github.com/Rajsitaula/akshar/milestone/1) | `open` | 1 | 0 | 0% |
+| [Milestone 2 - Language Intelligence & Dictionaries (v0.2.0)](https://github.com/Rajsitaula/akshar/milestone/2) | `open` | 5 | 0 | 0% |
+| [Milestone 3 - Android Expressive & Keyboard Experience (v0.3.0)](https://github.com/Rajsitaula/akshar/milestone/3) | `open` | 9 | 0 | 0% |
+| [Milestone 4 - Community Ecosystem: Corpus, Lab & Website](https://github.com/Rajsitaula/akshar/milestone/4) | `open` | 4 | 0 | 0% |
+| [Milestone 5 - Akshar Benchmark & Comparative Quality](https://github.com/Rajsitaula/akshar/milestone/5) | `open` | 5 | 0 | 0% |
+| [Milestone 6 - Android Public Beta & Release Operations (v0.5.0)](https://github.com/Rajsitaula/akshar/milestone/6) | `open` | 5 | 0 | 0% |
+| [Milestone 7 - Native iOS Alpha (v0.6.0)](https://github.com/Rajsitaula/akshar/milestone/7) | `open` | 3 | 0 | 0% |
+| [Milestone 8 - Native iOS Public Beta (v0.8.0)](https://github.com/Rajsitaula/akshar/milestone/8) | `open` | 1 | 0 | 0% |
+| [Milestone 9 - Akshar SDK v1.0 Distribution](https://github.com/Rajsitaula/akshar/milestone/9) | `open` | 1 | 0 | 0% |
+| [Milestone 10 - Akshar 1.0 Release](https://github.com/Rajsitaula/akshar/milestone/10) | `open` | 4 | 0 | 0% |
+
+*Note: Milestone issue completion percentages reflect tracked GitHub issue completion, not overall product quality or release readiness.*
 <!-- AKSHAR:GENERATED:END id="development-progress-snapshot" -->
 
 ---
@@ -65,6 +82,9 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
    - Zero physical-device Akshar vs. Gboard accuracy, latency, memory, or battery numbers have been measured yet. Every unmeasured metric stays strictly `NOT_MEASURED`.
 3. **Website & Akshar Lab Hosting:**
    - `website/` is fully implemented and verified in CI, but is **not yet deployed** on a live public domain.
+4. **GitHub Wiki & Project Tracking Status:**
+   - All 41 canonical bilingual Wiki pages (`_Sidebar.md` and `_Footer.md` included) synchronize automatically from `wiki/` via [`.github/workflows/wiki-sync.yml`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/wiki-sync.yml) using GitHub Actions `GITHUB_TOKEN`.
+   - Repository labels (49), milestones (`Milestone 1` through `Milestone 10`), parent Epics (7), and linked Sub-Issues (31) are live on `Rajsitaula/akshar` via [`.github/workflows/project-bootstrap.yml`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/project-bootstrap.yml); account-level GitHub Projects v2 synchronization awaits an owner-configured `PROJECT_TOKEN` repository secret ([`docs/PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md)).
 
 ---
 
