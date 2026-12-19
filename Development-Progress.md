@@ -27,12 +27,12 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | **App Version & Editions** | `0.4.0-alpha.1` (`offline` Strict Offline + `full` Full Edition, `minSdk` `26`) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Default Keyboard Modes** | 6 default subtypes (` - `, ` - `, ` - `, ` - `, ` - `, ` - `) | [`AksharDefaultSubtypes.kt`](https://github.com/Rajsitaula/akshar/blob/main/app/src/main/kotlin/dev/patrickgold/florisboard/ime/core/AksharDefaultSubtypes.kt) |
 | **Shared KMP Engine** | 21 public APIs (`JVM` + `NepaliLinguisticsKit` Apple XCFramework) | [`core/nepali-linguistics/build.gradle.kts`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/build.gradle.kts) |
-| **Bundled Dictionaries** | 50,000 Nepali (imported MPP, LGPL-2.1) + 58,000 English (SCOWL) - provisional frequencies | [`PROVENANCE.json`](https://github.com/Rajsitaula/akshar/blob/main/app/src/main/assets/ime/dict/ne_NP/PROVENANCE.json) |
+| **Bundled Dictionaries** | 136,940 Nepali (50,000 MPP LGPL-2.1 base + extended headwords, Leipzig CC-BY-4.0 frequencies) + 58,000 English (SCOWL) | [`PROVENANCE.json`](https://github.com/Rajsitaula/akshar/blob/main/app/src/main/assets/ime/dict/ne_NP/PROVENANCE.json) |
 | **Corpus Human-Verified Nepali Words** | 0 / 100,000 target (imported: 50,000) | [`corpus/manifests/catalog.json`](https://github.com/Rajsitaula/akshar/blob/main/corpus/manifests/catalog.json) |
 | **Benchmark Seed Dataset** | 215 / 5,000 target (`seed-v1`, provisional awaiting linguist review) | [`benchmarks/datasets/MANIFEST.json`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/datasets/MANIFEST.json) |
-| **Automated Tests** | 45 test files (395 test cases) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Last Completed `Akshar CI` (`main`)** | [`failure`](https://github.com/Rajsitaula/akshar/actions/runs/50498425698) at `90fbbecc` (2026-12-19) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Tracked Open Issues** | 38 open (7 `release-blocker`, 2 `good first issue`, 3 `help wanted`) | [GitHub Issues](https://github.com/Rajsitaula/akshar/issues) |
+| **Automated Tests** | 45 test files (397 test cases) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Last Completed `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50499312621) at `984e7a4d` (2026-12-19) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Tracked Open Issues** | 37 open (7 `release-blocker`, 2 `good first issue`, 3 `help wanted`) | [GitHub Issues](https://github.com/Rajsitaula/akshar/issues) |
 | **Central GitHub Project** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 38 enrolled items) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
 
 ### GitHub Project Board Snapshot ([Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1))
@@ -40,8 +40,9 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | Project Status | Items |
 | :--- | ---: |
 | `Backlog` | 11 |
-| `Ready` | 9 |
+| `Ready` | 8 |
 | `In Progress` | 12 |
+| `Review` | 1 |
 | `Blocked` | 2 |
 | `Deferred` | 4 |
 
@@ -56,7 +57,7 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | [Milestone 3 - Android Expressive & Keyboard Experience (v0.3.0)](https://github.com/Rajsitaula/akshar/milestone/3) | `open` | 9 | 0 | 0% |
 | [Milestone 4 - Community Ecosystem: Corpus, Lab & Website](https://github.com/Rajsitaula/akshar/milestone/4) | `open` | 4 | 0 | 0% |
 | [Milestone 5 - Akshar Benchmark & Comparative Quality](https://github.com/Rajsitaula/akshar/milestone/5) | `open` | 5 | 0 | 0% |
-| [Milestone 6 - Android Public Beta & Release Operations (v0.5.0)](https://github.com/Rajsitaula/akshar/milestone/6) | `open` | 5 | 0 | 0% |
+| [Milestone 6 - Android Public Beta & Release Operations (v0.5.0)](https://github.com/Rajsitaula/akshar/milestone/6) | `open` | 4 | 1 | 20% |
 | [Milestone 7 - Native iOS Alpha (v0.6.0)](https://github.com/Rajsitaula/akshar/milestone/7) | `open` | 3 | 0 | 0% |
 | [Milestone 8 - Native iOS Public Beta (v0.8.0)](https://github.com/Rajsitaula/akshar/milestone/8) | `open` | 1 | 0 | 0% |
 | [Milestone 9 - Akshar SDK v1.0 Distribution](https://github.com/Rajsitaula/akshar/milestone/9) | `open` | 1 | 0 | 0% |
@@ -88,9 +89,9 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 ## Key Epistemic Disclosures
 
 1. **Dictionaries & Lexicon Provenance:**
-   - A locally evaluated headword-only extraction from `sabdakosh.json` (`bikashpadhikari/nepali-brihat-sabdakosh-json` / Nepal Academy's *Nepali Brihat Sabdakosh*, extracted from a third-party Android app; MIT covers code only, dictionary data license unknown) is preserved locally under `.gitignore`d `local-datasets/` (`redistribution_confirmed: false`) and blocked from public Git/APKs pending written permission from Nepal Academy or legal clearance ([`docs/legal/SABDAKOSH_PROVENANCE_AND_LEGAL_ANALYSIS.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/legal/SABDAKOSH_PROVENANCE_AND_LEGAL_ANALYSIS.md)).
+   - The compiled offline `akshar_ne_v1.akd` (`136,940` words + `8,324` MWE/bigram heads) combines the 50,000-word Madan Puraskar Pustakalaya `ne_NP` base (`LGPL-2.1-only`), normalized headword-only vocabulary (`word` field only, zero definitions) from `bikashpadhikari/nepali-brihat-sabdakosh-json` (underlying: Nepal Academy's *Nepali Brihat Sabdakosh* from a third-party Android app; MIT covers code only, dictionary data license unknown; integrated by explicit project-owner decision on `2026-12-19`), and independent empirical frequencies + 12,000 bigrams from University of Leipzig (`nep_news_2020_100K`, `CC-BY-4.0`).
    - The built-in starter fallback lexicon (`akshar-starter-lexicon-v1`) is **provisional / generated** (`generated` tier).
-   - The bundled public 50,000-word Nepali (`mpp-ne-np-v1`, LGPL-2.1-only, compiled to `akshar_ne_v1.akd`) and 58,000-word English (`scowl-en-us-v1`, SCOWL Permissive) dictionaries are **imported** third-party datasets carrying `"provisional_frequencies": true` until calibrated with open/verified corpora.
+   - The bundled 58,000-word English (`scowl-en-us-v1`, SCOWL Permissive) dictionary provides bilingual English completions and code-switching.
 2. **Benchmarks & Google Gboard Comparisons:**
    - Zero physical-device Akshar vs. Gboard accuracy, latency, memory, or battery numbers have been measured yet. Every unmeasured metric stays strictly `NOT_MEASURED`.
 3. **Website & Akshar Lab Hosting:**
