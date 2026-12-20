@@ -31,7 +31,7 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | **Corpus Human-Verified Nepali Words** | 0 / 100,000 target (imported: 50,000) | [`corpus/manifests/catalog.json`](https://github.com/Rajsitaula/akshar/blob/main/corpus/manifests/catalog.json) |
 | **Benchmark Seed Dataset** | 215 / 5,000 target (`seed-v1`, provisional awaiting linguist review) | [`benchmarks/datasets/MANIFEST.json`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/datasets/MANIFEST.json) |
 | **Automated Tests** | 52 test files (438 test cases) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Last Completed `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50644725643) at `b492aebc` (2026-12-20) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Last Completed `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50646239800) at `a50c4fef` (2026-12-20) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
 | **Tracked Open Issues** | 36 open (7 `release-blocker`, 2 `good first issue`, 3 `help wanted`) | [GitHub Issues](https://github.com/Rajsitaula/akshar/issues) |
 | **Central GitHub Project** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 38 enrolled items) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
 
@@ -42,8 +42,8 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | `Backlog` | 10 |
 | `Ready` | 8 |
 | `In Progress` | 10 |
-| `Review` | 2 |
-| `Testing` | 1 |
+| `Review` | 1 |
+| `Testing` | 2 |
 | `Blocked` | 2 |
 | `Done` | 1 |
 | `Deferred` | 4 |
