@@ -42,8 +42,8 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | `Backlog` | 10 |
 | `Ready` | 8 |
 | `In Progress` | 10 |
-| `Review` | 2 |
-| `Testing` | 1 |
+| `Review` | 1 |
+| `Testing` | 2 |
 | `Blocked` | 2 |
 | `Done` | 1 |
 | `Deferred` | 4 |

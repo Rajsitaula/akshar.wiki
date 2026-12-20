@@ -31,7 +31,7 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 | **Shared KMP Engine API** | 21 public declarations (`JVM` + `NepaliLinguisticsKit` XCFramework) | [`core/nepali-linguistics/build.gradle.kts`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/build.gradle.kts) |
 | **Benchmark Seed Suite** | 215 provisional seed items (target: 5,000) | [`benchmarks/datasets/MANIFEST.json`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/datasets/MANIFEST.json) |
 | **Automated Test Suites** | 50 test files (423 test cases across KMP, Android, Python, Website) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Source Snapshot** | Commit `c3d43fed` (2026-12-20) | [c3d43fed](https://github.com/Rajsitaula/akshar/commit/c3d43fedcbc87909a1ec1b8e6d07f837d6cef620) |
+| **Source Snapshot** | Commit `0e0f78b4` (2026-12-20) | [0e0f78b4](https://github.com/Rajsitaula/akshar/commit/0e0f78b4b382b8e6577bbb6d69cb773932e89939) |
 <!-- AKSHAR:GENERATED:END id="home-status" -->
 
 ---
