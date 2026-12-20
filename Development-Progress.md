@@ -30,9 +30,9 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | **Bundled Dictionaries** | 136,940 Nepali (50,000 MPP LGPL-2.1 base + extended headwords, Leipzig CC-BY-4.0 frequencies) + 58,000 English (SCOWL) | [`PROVENANCE.json`](https://github.com/Rajsitaula/akshar/blob/main/app/src/main/assets/ime/dict/ne_NP/PROVENANCE.json) |
 | **Corpus Human-Verified Nepali Words** | 0 / 100,000 target (imported: 50,000) | [`corpus/manifests/catalog.json`](https://github.com/Rajsitaula/akshar/blob/main/corpus/manifests/catalog.json) |
 | **Benchmark Seed Dataset** | 215 / 5,000 target (`seed-v1`, provisional awaiting linguist review) | [`benchmarks/datasets/MANIFEST.json`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/datasets/MANIFEST.json) |
-| **Automated Tests** | 49 test files (416 test cases) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Automated Tests** | 50 test files (423 test cases) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
 | **Last Completed `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50589493260) at `84e9d4fa` (2026-12-20) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Tracked Open Issues** | 37 open (7 `release-blocker`, 2 `good first issue`, 3 `help wanted`) | [GitHub Issues](https://github.com/Rajsitaula/akshar/issues) |
+| **Tracked Open Issues** | 36 open (7 `release-blocker`, 2 `good first issue`, 3 `help wanted`) | [GitHub Issues](https://github.com/Rajsitaula/akshar/issues) |
 | **Central GitHub Project** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 38 enrolled items) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
 
 ### GitHub Project Board Snapshot ([Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1))
@@ -41,10 +41,11 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | :--- | ---: |
 | `Backlog` | 10 |
 | `Ready` | 8 |
-| `In Progress` | 11 |
+| `In Progress` | 10 |
 | `Review` | 2 |
 | `Testing` | 1 |
 | `Blocked` | 2 |
+| `Done` | 1 |
 | `Deferred` | 4 |
 
 *Note: Project status counts reflect tracked GitHub work items and never replace physical-device QA or human linguistic sign-off.*
@@ -57,7 +58,7 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | [Milestone 2 - Language Intelligence & Dictionaries (v0.2.0)](https://github.com/Rajsitaula/akshar/milestone/2) | `open` | 5 | 0 | 0% |
 | [Milestone 3 - Android Expressive & Keyboard Experience (v0.3.0)](https://github.com/Rajsitaula/akshar/milestone/3) | `open` | 9 | 0 | 0% |
 | [Milestone 4 - Community Ecosystem: Corpus, Lab & Website](https://github.com/Rajsitaula/akshar/milestone/4) | `open` | 4 | 0 | 0% |
-| [Milestone 5 - Akshar Benchmark & Comparative Quality](https://github.com/Rajsitaula/akshar/milestone/5) | `open` | 5 | 0 | 0% |
+| [Milestone 5 - Akshar Benchmark & Comparative Quality](https://github.com/Rajsitaula/akshar/milestone/5) | `open` | 4 | 1 | 20% |
 | [Milestone 6 - Android Public Beta & Release Operations (v0.5.0)](https://github.com/Rajsitaula/akshar/milestone/6) | `open` | 4 | 1 | 20% |
 | [Milestone 7 - Native iOS Alpha (v0.6.0)](https://github.com/Rajsitaula/akshar/milestone/7) | `open` | 3 | 0 | 0% |
 | [Milestone 8 - Native iOS Public Beta (v0.8.0)](https://github.com/Rajsitaula/akshar/milestone/8) | `open` | 1 | 0 | 0% |
