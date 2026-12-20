@@ -5,7 +5,7 @@
 Akshar Keyboard is currently distributed as **Android Alpha pre-release APKs** directly through GitHub Releases (no account or login required).
 
 > [!NOTE]
-> **Alpha Software Notice:** Akshar is in active early development and is **not yet production-ready**. Debug pre-releases use package ID `org.akshar.keyboard.debug` so they install cleanly side-by-side with Gboard, FlorisBoard, and future stable Akshar releases.
+> **Alpha Software Notice:** Akshar is in active early development and is **not yet production-ready**. Debug pre-releases use package ID `org.projectakshar.keyboard.debug` so they install cleanly side-by-side with Gboard, FlorisBoard, and future stable Akshar releases.
 
 ---
 
@@ -14,8 +14,8 @@ Akshar Keyboard is currently distributed as **Android Alpha pre-release APKs** d
 | Platform | Requirement / Status |
 | :--- | :--- |
 | **Android** | Android 8.0 Oreo or newer (`minSdk = 26`, `targetSdk = 36`) |
-| **Package ID (Alpha Debug)** | `org.akshar.keyboard.debug` *(coexists with FlorisBoard and Gboard)* |
-| **Package ID (Planned Stable)** | `org.akshar.keyboard` *(proposed production ID, subject to store availability)* |
+| **Package ID (Alpha Debug)** | `org.projectakshar.keyboard.debug` *(coexists with FlorisBoard and Gboard)* |
+| **Package ID (Planned Stable)** | `org.projectakshar.keyboard` *(proposed production ID, subject to store availability)* |
 | **Google Play / F-Droid** | **Planned** for Beta / v1.0 - not yet listed on Google Play or F-Droid |
 | **iOS** | **Planned** - shared KMP engine (`NepaliLinguisticsKit.xcframework`) builds and passes tests on macOS CI; native Swift keyboard app is not yet available on TestFlight or App Store ([iOS Development](iOS-Development)) |
 
@@ -44,20 +44,21 @@ Akshar builds two Android flavors from the same open-source codebase ([ADR-0004]
 ## Verified Releases & Direct Downloads
 
 <!-- AKSHAR:GENERATED:START id="installation-releases" -->
-- **Minimum Android Version:** Android 8.0+ (`minSdk` `26`) · Current repository version: `0.5.0-alpha.1` *(Early Alpha - not yet production-ready)*.
+- **Minimum Android Version:** Android 8.0+ (`minSdk` `26`) · Current repository version: `0.7.0-alpha.1` *(Early Alpha - not yet production-ready)*.
 - **Official Releases Page:** [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) · Release workflow: [`.github/workflows/release.yml`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/release.yml).
 
-**Latest Published Pre-Release:** [`v0.5.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.5.0-alpha.1) (2026-12-19)
+**Latest Published Pre-Release:** [`v0.7.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.7.0-alpha.1) (2026-12-20)
 
 | Verified Asset | Size | Direct Download |
 | :--- | ---: | :--- |
-| `SHA256SUMS.txt` | 635 B | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.5.0-alpha.1/SHA256SUMS.txt) |
-| `akshar-v0.5.0-alpha.1-full-debug.apk` | 36.3 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.5.0-alpha.1/akshar-v0.5.0-alpha.1-full-debug.apk) |
-| `akshar-v0.5.0-alpha.1-full-debug.cdx.json` | 329.3 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.5.0-alpha.1/akshar-v0.5.0-alpha.1-full-debug.cdx.json) |
-| `akshar-v0.5.0-alpha.1-offline-debug.apk` | 36.3 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.5.0-alpha.1/akshar-v0.5.0-alpha.1-offline-debug.apk) |
-| `akshar-v0.5.0-alpha.1-offline-debug.cdx.json` | 330.0 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.5.0-alpha.1/akshar-v0.5.0-alpha.1-offline-debug.cdx.json) |
-| `akshar-v0.5.0-alpha.1-rust.cdx.json` | 30.1 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.5.0-alpha.1/akshar-v0.5.0-alpha.1-rust.cdx.json) |
-| `akshar-v0.5.0-alpha.1-website.cdx.json` | 218.2 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.5.0-alpha.1/akshar-v0.5.0-alpha.1-website.cdx.json) |
+| `SHA256SUMS.txt` | 643 B | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/SHA256SUMS.txt) |
+| `SIGNING_CERT_SHA256.txt` | 280 B | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/SIGNING_CERT_SHA256.txt) |
+| `akshar-v0.7.0-alpha.1-full-release.apk` | 13.8 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-full-release.apk) |
+| `akshar-v0.7.0-alpha.1-full-release.cdx.json` | 320.8 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-full-release.cdx.json) |
+| `akshar-v0.7.0-alpha.1-offline-release.apk` | 13.8 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-offline-release.apk) |
+| `akshar-v0.7.0-alpha.1-offline-release.cdx.json` | 321.4 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-offline-release.cdx.json) |
+| `akshar-v0.7.0-alpha.1-rust.cdx.json` | 30.1 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-rust.cdx.json) |
+| `akshar-v0.7.0-alpha.1-website.cdx.json` | 218.2 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-website.cdx.json) |
 <!-- AKSHAR:GENERATED:END id="installation-releases" -->
 
 ---
@@ -103,8 +104,8 @@ Confirm that the SHA-256 hex digest matches byte-for-byte.
 
 ## Upgrading or Switching Editions
 
-- **Upgrading within the same Alpha series:** Because `offline` and `full` debug APKs share the `org.akshar.keyboard.debug` package ID and CI debug signing key within the workflow, you can normally install a newer build directly over an older one - or uninstall the previous debug build first if Android reports a signature mismatch (e.g., when switching between a local developer build and a GitHub Release build).
-- **Switching between Strict Offline and Full:** Uninstall `org.akshar.keyboard.debug` first if you want a clean permission reset (especially when moving from `full` down to `offline`), then install the desired edition.
+- **Upgrading within the same Alpha series:** Because `offline` and `full` debug APKs share the `org.projectakshar.keyboard.debug` package ID and CI debug signing key within the workflow, you can normally install a newer build directly over an older one - or uninstall the previous debug build first if Android reports a signature mismatch (e.g., when switching between a local developer build and a GitHub Release build).
+- **Switching between Strict Offline and Full:** Uninstall `org.projectakshar.keyboard.debug` first if you want a clean permission reset (especially when moving from `full` down to `offline`), then install the desired edition.
 - **Want the latest `main` features before a tagged release?** Developers can compile directly from source - see **[Build From Source](Build-From-Source)** or inspect CI build artifacts on [Akshar CI](https://github.com/Rajsitaula/akshar/actions/workflows/android.yml) (GitHub login required for CI workflow artifacts).
 
 ---
