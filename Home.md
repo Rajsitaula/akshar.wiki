@@ -22,7 +22,7 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 | :--- | :--- | :--- |
 | **Current Version** | `0.7.0-alpha.1` (versionCode `7`, Early Alpha - not yet production-ready) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Latest Published Release** | [`v0.7.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.7.0-alpha.1) (2026-12-20, 8 verified asset(s)) | [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) |
-| **Latest `Akshar CI` (`main`)** | [`failure`](https://github.com/Rajsitaula/akshar/actions/runs/50727523906) at `14c9a677` (2026-12-21) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Latest `Akshar CI` (`main`)** | [`failure`](https://github.com/Rajsitaula/akshar/actions/runs/50730519418) at `b71c1bee` (2026-12-21) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
 | **GitHub Project Board** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 38 tracked item(s)) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
 | **Application ID** | `org.projectakshar.keyboard` (`.debug` suffix on debug builds) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Android Support** | Android 8.0+ (`minSdk` `26`, `targetSdk` `36`, `compileSdk` `36`) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
