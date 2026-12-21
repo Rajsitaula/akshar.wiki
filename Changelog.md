@@ -9,17 +9,17 @@ All notable changes to **Akshar (अक्षर)** are tracked canonically in [
 <!-- AKSHAR:GENERATED:START id="changelog-recent" -->
 ### [Unreleased]
 
+- **One-Step-Per-Screen Onboarding Wizard (`SetupScreen`, `SetupWizard`, `AppPrefs`):**
+- Replaced the compressed single-page setup accordion with a spacious one-option-per-screen wizard featuring a progress indicator, Back/Continue navigation, and automatic advance when returning from Android System Settings or the input-method picker.
+- Added an initial **Choose App Language** first screen (`English` / `नेपाली`) that switches the app UI live on tap and persists `internal.hasChosenAppLanguage` across Activity recreation, followed by dedicated full-screen steps for Enable Akshar, Select Akshar, optional Android 13+ Crash Report Notifications (with a Skip option), full-size Keyboard Layout selection, and Finish Up.
+- **Top-Right English / Nepali App Language Toggle (`AppLanguageToggle`, `HomeScreen`, `Resources`):**
+- Added a one-tap **EN | ने** language toggle pill to the top-right app bar of Settings Home (and onboarding steps 2+) to switch the app interface live between English and Nepali without restarting, and fixed `ProvideLocalizedResources` so `{app_name}` updates immediately with the selected app language (`Akshar` / `अक्षर`).
 - **Enabled Swipe Typing by Default (`AppPrefs`, `FlorisApplication`):** Set `prefs.glide.enabled` default to `true` with a one-time upgrade migration (`glide__has_migrated_enabled_default`) so both fresh installs and upgraders get offline gesture typing immediately on **English QWERTY** (`qwerty`) and **Romanized Nepali** (`nepali_romanized`), while continuing to suppress swipe detection on Traditional Bakaman, Preeti, Unicode Phonetic, and Direct Alphabet to prevent accidental misfires (toggleable anytime in **Settings -> Gestures**).
 - **Transliteration-Aided Nepali & Contextual English Swipe Engine (`AksharSwipeTypingPolicy`, `StatisticalGlideTypingClassifier`, `GlideTypingManager`, `AksharBinaryLexicon`, `NepaliCoreLexicon`, `EnglishWordEngine`):**
 - Fixed `TextKeyboardLayout` passing unlaid-out `0x0` key bounds to the glide classifier on first render, moved classifier & pruner builds off the UI thread (`Dispatchers.Default`), fixed startup empty-vocabulary caching races, and replaced underflowing Float scoring with numerically stable Double log-space scoring + NaN-safe resampling.
 - Populated offline swipe vocabularies from the full 58,000-word SCOWL English lexicon (`EnglishWordEngine.topWords`), the full 136,940-word `AKD1` Nepali binary lexicon (`AksharBinaryLexicon.topEntries`), Architecture A curated Nepali chat aliases (`testo`, `yesto`, `vayo`, `xaina`, `hunxa`, etc.), informal variants (`chh->x`, `bh->v`), bilingual code-switch words, and `UserLexiconOverlay` personal words/shortcuts.
 - Added multi-hypothesis transliteration fusion with bigram/trigram Nepali context and key-path OOV fallback on `nepali_romanized`, plus contextual English bigram reranking on `qwerty`.
-- Fixed post-gesture Smartbar alternative replacement and 1-tap Backspace full-word deletion for both Devanagari and English swipes (`EditorInstance.lastGestureCommit`).
-- **Full Physical Keyboard Mapping (`NepaliHardwareKeyMapper`, `AksharHardwareKeyboardMapper`, `KeyboardManager`, `EditorInstance`, `NlpManager`, `NepaliRomanizedProvider`):**
-- Fixed physical (Bluetooth / USB / Chromebook) keyboards continuing to type raw English when a Nepali layout is active (`KeyboardManager.onHardwareKeyDown` previously ignored all character and Backspace keys).
-- Wired **Traditional Bakaman** (`nepali_bakaman`, 47 normal + 47 shifted keys via `BakamanKeyMapper`), **Preeti Half-Shift** (`nepali_bakaman_preeti`, with all 11 half-consonant Shift overrides and opt-in Preeti `ि` reordering), **Nepali Unicode Phonetic** (`nepali_unicode_phonetic`), and **Direct Nepali Alphabet** (`nepali_alphabet`) through `DevanagariUnicodeComposer`.
-- Wired **Romanized Nepali** (`nepali_romanized`) printable keys and Backspace through Akshar's composing and transliteration pipeline, hydrated `EditorInstance` state in `handleStartInput` so physical typing works even when the on-screen keyboard is hidden, and added a zero-I/O synchronous Romanized auto-commit guard for rapid Space/Enter/punctuation commits.
-- *…and 2 additional entries in [`CHANGELOG.md`](https://github.com/Rajsitaula/akshar/blob/main/CHANGELOG.md).*
+- *…and 7 additional entries in [`CHANGELOG.md`](https://github.com/Rajsitaula/akshar/blob/main/CHANGELOG.md).*
 
 ### [0.7.1-alpha.1] - 2026-12-21
 
