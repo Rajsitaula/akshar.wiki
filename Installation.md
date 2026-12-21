@@ -59,21 +59,21 @@ Akshar builds two Android flavors from the same open-source codebase ([ADR-0004]
 ## Verified Releases & Direct Downloads
 
 <!-- AKSHAR:GENERATED:START id="installation-releases" -->
-- **Minimum Android Version:** Android 8.0+ (`minSdk` `26`) · Current repository version: `0.7.0-alpha.1` *(Early Alpha - not yet production-ready)*.
+- **Minimum Android Version:** Android 8.0+ (`minSdk` `26`) · Current repository version: `0.7.1-alpha.1` *(Early Alpha - not yet production-ready)*.
 - **Official Releases Page:** [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) · Release workflow: [`.github/workflows/release.yml`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/release.yml).
 
-**Latest Published Pre-Release:** [`v0.7.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.7.0-alpha.1) (2026-12-20)
+**Latest Published Pre-Release:** [`v0.7.1-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.7.1-alpha.1) (2026-12-21)
 
 | Verified Asset | Size | Direct Download |
 | :--- | ---: | :--- |
-| `SHA256SUMS.txt` | 643 B | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/SHA256SUMS.txt) |
-| `SIGNING_CERT_SHA256.txt` | 280 B | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/SIGNING_CERT_SHA256.txt) |
-| `akshar-v0.7.0-alpha.1-full-release.apk` | 13.8 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-full-release.apk) |
-| `akshar-v0.7.0-alpha.1-full-release.cdx.json` | 320.8 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-full-release.cdx.json) |
-| `akshar-v0.7.0-alpha.1-offline-release.apk` | 13.8 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-offline-release.apk) |
-| `akshar-v0.7.0-alpha.1-offline-release.cdx.json` | 321.4 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-offline-release.cdx.json) |
-| `akshar-v0.7.0-alpha.1-rust.cdx.json` | 30.1 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-rust.cdx.json) |
-| `akshar-v0.7.0-alpha.1-website.cdx.json` | 218.2 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-website.cdx.json) |
+| `SHA256SUMS.txt` | 643 B | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/SHA256SUMS.txt) |
+| `SIGNING_CERT_SHA256.txt` | 280 B | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/SIGNING_CERT_SHA256.txt) |
+| `akshar-v0.7.1-alpha.1-full-release.apk` | 10.2 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-full-release.apk) |
+| `akshar-v0.7.1-alpha.1-full-release.cdx.json` | 320.8 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-full-release.cdx.json) |
+| `akshar-v0.7.1-alpha.1-offline-release.apk` | 10.1 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-offline-release.apk) |
+| `akshar-v0.7.1-alpha.1-offline-release.cdx.json` | 321.4 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-offline-release.cdx.json) |
+| `akshar-v0.7.1-alpha.1-rust.cdx.json` | 30.1 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-rust.cdx.json) |
+| `akshar-v0.7.1-alpha.1-website.cdx.json` | 218.2 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-website.cdx.json) |
 <!-- AKSHAR:GENERATED:END id="installation-releases" -->
 
 ---

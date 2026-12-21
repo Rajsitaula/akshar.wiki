@@ -13,7 +13,7 @@ A Nepali keyboard succeeds or fails on **Devanagari Unicode correctness, Bakaman
 | Suite | Directory | Test Files | Test Cases | Command |
 | :--- | :--- | ---: | ---: | :--- |
 | Akshar Engine (KMP `commonTest`) | [`core/nepali-linguistics/src/commonTest`](https://github.com/Rajsitaula/akshar/tree/main/core/nepali-linguistics/src/commonTest) | 15 | 153 | `./gradlew :core:nepali-linguistics:jvmTest` |
-| Android App Unit Tests | [`app/src/test`](https://github.com/Rajsitaula/akshar/tree/main/app/src/test) | 27 | 164 | `./gradlew :app:testOfflineDebugUnitTest :app:testFullDebugUnitTest` |
+| Android App Unit Tests | [`app/src/test`](https://github.com/Rajsitaula/akshar/tree/main/app/src/test) | 28 | 165 | `./gradlew :app:testOfflineDebugUnitTest :app:testFullDebugUnitTest` |
 | Dictionary Pipeline Tests | [`tools/dict-pipeline`](https://github.com/Rajsitaula/akshar/tree/main/tools/dict-pipeline) | 1 | 13 | `python3 -B -m unittest -v tools/dict-pipeline/test_pipeline.py` |
 | CycloneDX SBOM & Compliance Tests | [`tools/sbom`](https://github.com/Rajsitaula/akshar/tree/main/tools/sbom) | 1 | 6 | `python3 -B -m unittest -v tools/sbom/test_sbom.py` |
 | Akshar Corpus CLI Tests | [`tools/corpus`](https://github.com/Rajsitaula/akshar/tree/main/tools/corpus) | 1 | 27 | `python3 -B -m unittest -v tools/corpus/test_corpus.py` |
@@ -21,9 +21,9 @@ A Nepali keyboard succeeds or fails on **Devanagari Unicode correctness, Bakaman
 | Website & Akshar Lab Tests | [`website/src`](https://github.com/Rajsitaula/akshar/tree/main/website/src) | 8 | 36 | `cd website && npm test` |
 | Wiki Automation Tests | [`scripts/wiki`](https://github.com/Rajsitaula/akshar/tree/main/scripts/wiki) | 1 | 28 | `python3 -B -m unittest -v scripts/wiki/test_wiki.py` |
 | Project Automation Tests | [`scripts/project`](https://github.com/Rajsitaula/akshar/tree/main/scripts/project) | 1 | 23 | `python3 -B -m unittest -v scripts/project/test_project_automation.py` |
-| **Total** | - | **58** | **496** | See [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Total** | - | **59** | **497** | See [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
 
-*Latest completed `Akshar CI` run on `main`: [`failure`](https://github.com/Rajsitaula/akshar/actions/runs/50730519418) at commit `b71c1bee` (2026-12-21).*
+*Latest completed `Akshar CI` run on `main`: [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50781309360) at commit `c930137c` (2026-12-21).*
 <!-- AKSHAR:GENERATED:END id="test-suites" -->
 
 ---

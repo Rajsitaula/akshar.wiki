@@ -65,21 +65,21 @@ https://play.google.com/store/apps/details?id=org.projectakshar.keyboard *(न�
 ## प्रमाणित रिलिज र सिधा डाउनलोड लिंकहरू
 
 <!-- AKSHAR:GENERATED:START id="installation-releases-ne" -->
-- **न्यूनतम आवश्यकता:** Android 8.0+ (API `26`+), वर्तमान स्रोत संस्करण `0.7.0-alpha.1` (प्रारम्भिक अल्फा - अझै उत्पादन-तयार होइन)।
+- **न्यूनतम आवश्यकता:** Android 8.0+ (API `26`+), वर्तमान स्रोत संस्करण `0.7.1-alpha.1` (प्रारम्भिक अल्फा - अझै उत्पादन-तयार होइन)।
 - **आधिकारिक रिलिज पृष्ठ:** [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) (रिलिज नोट्स: [`CHANGELOG.md`](https://github.com/Rajsitaula/akshar/blob/main/CHANGELOG.md))।
 
-**नवीनतम प्रकाशित प्रि-रिलिज:** [`v0.7.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.7.0-alpha.1) (2026-12-20)
+**नवीनतम प्रकाशित प्रि-रिलिज:** [`v0.7.1-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.7.1-alpha.1) (2026-12-21)
 
 | फाइल | आकार | डाउनलोड |
 | :--- | ---: | :--- |
-| `SHA256SUMS.txt` | 643 B | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/SHA256SUMS.txt) |
-| `SIGNING_CERT_SHA256.txt` | 280 B | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/SIGNING_CERT_SHA256.txt) |
-| `akshar-v0.7.0-alpha.1-full-release.apk` | 13.8 MB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-full-release.apk) |
-| `akshar-v0.7.0-alpha.1-full-release.cdx.json` | 320.8 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-full-release.cdx.json) |
-| `akshar-v0.7.0-alpha.1-offline-release.apk` | 13.8 MB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-offline-release.apk) |
-| `akshar-v0.7.0-alpha.1-offline-release.cdx.json` | 321.4 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-offline-release.cdx.json) |
-| `akshar-v0.7.0-alpha.1-rust.cdx.json` | 30.1 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-rust.cdx.json) |
-| `akshar-v0.7.0-alpha.1-website.cdx.json` | 218.2 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-website.cdx.json) |
+| `SHA256SUMS.txt` | 643 B | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/SHA256SUMS.txt) |
+| `SIGNING_CERT_SHA256.txt` | 280 B | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/SIGNING_CERT_SHA256.txt) |
+| `akshar-v0.7.1-alpha.1-full-release.apk` | 10.2 MB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-full-release.apk) |
+| `akshar-v0.7.1-alpha.1-full-release.cdx.json` | 320.8 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-full-release.cdx.json) |
+| `akshar-v0.7.1-alpha.1-offline-release.apk` | 10.1 MB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-offline-release.apk) |
+| `akshar-v0.7.1-alpha.1-offline-release.cdx.json` | 321.4 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-offline-release.cdx.json) |
+| `akshar-v0.7.1-alpha.1-rust.cdx.json` | 30.1 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-rust.cdx.json) |
+| `akshar-v0.7.1-alpha.1-website.cdx.json` | 218.2 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-website.cdx.json) |
 <!-- AKSHAR:GENERATED:END id="installation-releases-ne" -->
 
 ---

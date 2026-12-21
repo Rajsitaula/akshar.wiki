@@ -9,6 +9,10 @@ All notable changes to **Akshar (अक्षर)** are tracked canonically in [
 <!-- AKSHAR:GENERATED:START id="changelog-recent" -->
 ### [Unreleased]
 
+- **Activated Architecture A in Android Production (`AksharLinguisticsStore`, `AksharLinguisticsStoreConfigTest`):** Wired `TransliterationEnhancementConfig.ARCHITECTURE_A` into `AksharLinguisticsStore.romanizedTransliterator` (both initial starter engine and post-asset `ensureLoaded`), enabling chat-spelling normalization (`testo` -> `त्यस्तो`, `yesto` -> `यस्तो`, `vayo` -> `भयो`), elongation collapsing (`ramroooo` -> `राम्रो`, `hunxaaaa` -> `हुन्छ`), mid-word `jn` fix (`rajnitile`), negative `na-` verb prefixes, and Nepal Academy `हरू` morphology while preserving 100% English code-switching, zero bundled neural weights, and Strict Offline / F-Droid compliance.
+
+### [0.7.1-alpha.1] - 2026-12-21
+
 - **Native library size optimization & zero-weight experimental Rust JNI runtime (`lib/native/src/main/rust/{Cargo.toml,CMakeLists.txt,exports.map,src/neural_fallback.rs,src/lib.rs}`, `AksharNeuralBridge`):** Added `[profile.release]` (`opt-level="z"`, LTO, `codegen-units=1`, `panic="abort"`, `strip="symbols"`), symbol export map, and `--gc-sections`/`--strip-all` shrinking ARM64 `libfl_native.so` from 1,454 KB down to 399 KB raw (180 KB compressed) while adding an experimental, zero-dependency INT8/INT4 NEON transformer runtime with cooperative atomic cancellation and zero bundled weights.
 - **Optimized Architecture A & typing modes (`TransliterationEnhancementConfig`, `TransliterationMode`, `NikitInspiredEnhancements`, `DirectNepaliAliasesData`):** Optimized hot paths bringing `0.1.0-seed` `romanized_words.latency.p95_ms` to **3.86 ms** (passing the ≤ 5.0 ms CI gate; Nepalipi 4,092 p95 **3.69 ms**, zero accuracy loss), added explicit `BILINGUAL_MIXED` vs `NEPALI_ONLY` modes, and kept `TransliterationEnhancementConfig.DISABLED` as the default (byte-identical to `v0.7.0`).
 - **Experimental Architecture D async hybrid pipeline (`HybridNeuralTransliterator`, `AksharExperimentalNeuralFallback`):** Added KMP `NeuralFallbackEngine`, `ConfidenceGatePolicy`, `HybridTransliterationCoordinator` (bounded LRU cache, lazy init, cooperative cancellation, idle `releaseMemory()`), and opt-in Android `AsyncHybridSuggestionController` (disabled by default; zero main-thread inference).
@@ -20,12 +24,6 @@ All notable changes to **Akshar (अक्षर)** are tracked canonically in [
 - Replaced the static guide list with a 9-step graphical tour drawn on an interactive keyboard illustration rendered in the user's active theme with spotlight callouts and font-scale-safe labels.
 - Walks through the keyboard overview, Flag layout switcher, Bikram Sambat (BS) calendar & date converter, Wakyansa pre-formatted snippets, long-press Enter (`Shift+Enter`), Nepali themes, offline Nepali/Romanized/English emoji search, offline Preeti <-> Unicode converter, and Devanagari `▸|◂` ZWJ / `◂|▸` ZWNJ joiner key.
 - *…and 13 additional entries in [`CHANGELOG.md`](https://github.com/Rajsitaula/akshar/blob/main/CHANGELOG.md).*
-
-### [0.7.0-alpha.1] - 2026-12-20
-
-- Updated `projectApplicationId=org.projectakshar.keyboard`, `projectVersionCode=7`, and `projectVersionName=0.7.0-alpha.1` in `gradle.properties` (keeping internal `namespace = "dev.patrickgold.florisboard"` in `app/build.gradle.kts` unchanged), and updated `.github/workflows/release.yml`, SBOM scripts/tests, Wiki generator/tests, website, and active documentation to use `org.projectakshar.keyboard` consistently.
-- Restricted `.github/workflows/play-aab.yml` strictly to the **Strict Offline Edition (`edition=offline`)** matching Google Play Console policy, asserting `package="org.projectakshar.keyboard"`, zero `android.permission.INTERNET`, and zero `android.permission.RECORD_AUDIO` on the merged `offlineRelease` manifest.
-- Added transient Maven Central HTTP 429 retry resilience to signed release APK builds in `.github/workflows/release.yml` (superseding the unpublished `v0.6.0-alpha.1` tag attempt).
 
 *Full history: [`CHANGELOG.md`](https://github.com/Rajsitaula/akshar/blob/main/CHANGELOG.md)*
 <!-- AKSHAR:GENERATED:END id="changelog-recent" -->
