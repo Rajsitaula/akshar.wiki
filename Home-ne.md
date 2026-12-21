@@ -36,7 +36,7 @@
 
 ---
 
-## Android Alpha डाउनलोड गर्नुहोस् (`v0.7.0-alpha.1`)
+## Android Alpha डाउनलोड गर्नुहोस् (`v0.7.1-alpha.1`)
 
 ### विकल्प १: गुगल प्ले क्लोज्ड टेस्टिङ (Strict Offline संस्करण)
 अक्षरको बेटा परीक्षणमा सहभागी हुने तरिका (`org.projectakshar.keyboard`, शून्य `INTERNET` र शून्य `RECORD_AUDIO`):
@@ -49,11 +49,11 @@
 **नोट:** फाराम भर्दा र गुगल प्ले स्टोरमा एउटै गुगल खाता प्रयोग गर्नुहोला। हाम्रो भाषा, हाम्रो अक्षर। 🇳🇵
 
 ### विकल्प २: प्रत्यक्ष हस्ताक्षरित APK डाउनलोड (कुनै खाता आवश्यक पर्दैन)
-स्थायी रूपमा हस्ताक्षरित `v0.7.0-alpha.1` pre-release सिधै GitHub Releases बाट डाउनलोड गर्नुहोस्:
+स्थायी रूपमा हस्ताक्षरित `v0.7.1-alpha.1` pre-release सिधै GitHub Releases बाट डाउनलोड गर्नुहोस्:
 
-- **[Strict Offline संस्करण (`akshar-v0.7.0-alpha.1-offline-release.apk`)](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-offline-release.apk)** - *सिफारिस गरिएको:* `INTERNET` र `RECORD_AUDIO` अनुमति पूर्णतः नभएको संस्करण।
-- **[Full संस्करण (`akshar-v0.7.0-alpha.1-full-release.apk`)](https://github.com/Rajsitaula/akshar/releases/download/v0.7.0-alpha.1/akshar-v0.7.0-alpha.1-full-release.apk)** - ऐच्छिक Voice Typing सुविधासहित (`RECORD_AUDIO` केवल `full` मा सीमित)।
-- **[रिलिज नोट, SBOM र `SHA256SUMS.txt`](https://github.com/Rajsitaula/akshar/releases/tag/v0.7.0-alpha.1)** | **[सबै GitHub Releases](https://github.com/Rajsitaula/akshar/releases)**
+- **[Strict Offline संस्करण (`akshar-v0.7.1-alpha.1-offline-release.apk`)](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-offline-release.apk)** - *सिफारिस गरिएको:* `INTERNET` र `RECORD_AUDIO` अनुमति पूर्णतः नभएको संस्करण।
+- **[Full संस्करण (`akshar-v0.7.1-alpha.1-full-release.apk`)](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-full-release.apk)** - ऐच्छिक Voice Typing सुविधासहित (`RECORD_AUDIO` केवल `full` मा सीमित; `INTERNET` शून्य)।
+- **[रिलिज नोट, SBOM र `SHA256SUMS.txt`](https://github.com/Rajsitaula/akshar/releases/tag/v0.7.1-alpha.1)** | **[सबै GitHub Releases](https://github.com/Rajsitaula/akshar/releases)**
 
 चरणबद्ध मद्दतका लागि **[इन्स्टलेसन गाइड](Installation-ne)** र **[सुरुवात गाइड](Getting-Started-ne)** पढ्नुहोस्।
 
