@@ -9,17 +9,17 @@ All notable changes to **Akshar (अक्षर)** are tracked canonically in [
 <!-- AKSHAR:GENERATED:START id="changelog-recent" -->
 ### [Unreleased]
 
+- **Opt-in rule enhancements (`TransliterationEnhancementConfig`, `NikitInspiredEnhancements`, `DirectNepaliAliasesData`):** Model-free ideas adapted from [NikitHamal/transliteration](https://github.com/NikitHamal/transliteration) (MIT, commit `a555f6d3`): elongation normalization, direct Nepali alias table, strict-aspiration penalty, curated-stem inflection (`rajnitile` → `राजनीतिले`). Disabled by default: `RomanizedNepaliTransliterator()` and `RomanizedNepaliTransliterator(lexicon, englishEngine)` produce byte-identical output to `v0.7.0` on seed (120), v2 (270) and Nepalipi (4,092) words.
+- **Binary compatibility:** Added an explicit `RomanizedNepaliTransliterator(lexicon, englishEngine)` secondary constructor so existing JVM bytecode and Swift/ObjC callers keep their signature after the new `enhancementConfig` parameter.
+- **Opt-in sentence grammar post-processor (`NepaliGrammarPostProcessor`):** Lexicon-attested subject–verb agreement and danda handling; not wired into the keyboard.
+- **Benchmarks:** Added `benchmarks/tools/compare_nikit_akshar.py` (stdlib, 19 unit tests), `benchmarks/tools/jvm/AksharHybridRunner.java`, and [`benchmarks/reports/nikit-vs-akshar.md`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/reports/nikit-vs-akshar.md). Host ARM64 measurements only; Android device metrics are `NOT_MEASURED`. Corrected an earlier sentence-driver danda bug (Akshar Nepalipi sentence WER 18.11%, not 20.39%).
+- **Docs:** [`docs/research/NIKIT_TRANSLITERATION_FEASIBILITY.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/research/NIKIT_TRANSLITERATION_FEASIBILITY.md) and [ADR-0005](https://github.com/Rajsitaula/akshar/blob/main/docs/adr/0005-nikit-transliteration-integration.md) (Proposed). No neural weights are committed or shipped.
+- **Licensing:** Added the NikitHamal/transliteration MIT notice to `NOTICE`, `app/src/main/assets/license/notice.txt` and `THIRD_PARTY_NOTICES.md`.
 - **Theme-Aware 9-Step Interactive Tour (`AksharGuideScreen`, `AksharTour`, `GuideSpotlight`, `AksharKeyboardIllustration`, `ThemePreviewCard`):**
 - Replaced the static guide list with a 9-step graphical tour drawn on an interactive keyboard illustration rendered in the user's active theme with spotlight callouts and font-scale-safe labels.
 - Walks through the keyboard overview, Flag layout switcher, Bikram Sambat (BS) calendar & date converter, Wakyansa pre-formatted snippets, long-press Enter (`Shift+Enter`), Nepali themes, offline Nepali/Romanized/English emoji search, offline Preeti <-> Unicode converter, and Devanagari `▸|◂` ZWJ / `◂|▸` ZWNJ joiner key.
 - Respects reduced motion (`ANIMATOR_DURATION_SCALE == 0`), loads theme assets lazily, exits cleanly on Back from step 1, and ships bilingual English/Nepali copy with unit tests (`AksharTourStepsTest`).
-- **Welcome Setup Screen (`SetupScreen`, `AksharHero`):** Added a measured Welcome hero with the Akshar mark, tagline, and theme-aware keyboard illustration so onboarding setup steps stay visible and never get squeezed (`WelcomeSetupLayoutTest`).
-- **Grouped Settings Home (`HomeScreen`, `HomeSections`):** Redesigned Settings Home with an activation status chip, live preview card featuring a **"Take the tour"** entry point, and grouped Material 3 section cards preserving surface styling behind preference rows (`HomeSectionsTest`).
-- **Built-in Nepali Theme Collection (`app/src/main/assets/ime/theme/org.projectakshar.themes/`, `tools/themes/generate_theme_art.py`, `ThemePreviewCard`):**
-- Added **Akshar Everest (Day)**, **Akshar Chandra-Surya (Night)**, **Akshar Jhanda (Night)** (two stacked pennants with blue border), **Akshar Rastriya (Day)**, **Akshar Dhaka Topi (Day)** (horizontal multicolour weave bands), and **Akshar Daura (Day)**.
-- Generated deterministic original PNG artwork (`tools/themes/test_theme_art.py` wired into `.github/workflows/android.yml`) with WCAG AA (>= 4.5:1) key-label contrast and complete stylesheet fallbacks.
-- **Original Offline Nepali Sticker Packs (`NepaliStickerPacks`, `NepaliStickerRenderer`, `NepaliUtilitiesPanel`):** Added 18 original Apache-2.0 Nepali stickers across four categories (Greetings, Festivals, Everyday, Tea & Food) and a 100% offline 512px Devanagari text-to-sticker generator rendered locally with Android `Canvas` + HarfBuzz `StaticLayout`, delivered via `InputConnectionCompat.commitContent` and the existing `FileProvider` (`stickers/` cache path).
-- *…and 6 additional entries in [`CHANGELOG.md`](https://github.com/Rajsitaula/akshar/blob/main/CHANGELOG.md).*
+- *…and 12 additional entries in [`CHANGELOG.md`](https://github.com/Rajsitaula/akshar/blob/main/CHANGELOG.md).*
 
 ### [0.7.0-alpha.1] - 2026-12-20
 
