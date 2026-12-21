@@ -22,7 +22,7 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 | :--- | :--- | :--- |
 | **Current Version** | `0.7.0-alpha.1` (versionCode `7`, Early Alpha - not yet production-ready) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Latest Published Release** | [`v0.7.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.7.0-alpha.1) (2026-12-20, 8 verified asset(s)) | [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) |
-| **Latest `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50646239800) at `a50c4fef` (2026-12-20) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Latest `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50648020090) at `b1791e65` (2026-12-20) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
 | **GitHub Project Board** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 38 tracked item(s)) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
 | **Application ID** | `org.projectakshar.keyboard` (`.debug` suffix on debug builds) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Android Support** | Android 8.0+ (`minSdk` `26`, `targetSdk` `36`, `compileSdk` `36`) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
@@ -31,7 +31,7 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 | **Shared KMP Engine API** | 21 public declarations (`JVM` + `NepaliLinguisticsKit` XCFramework) | [`core/nepali-linguistics/build.gradle.kts`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/build.gradle.kts) |
 | **Benchmark Seed Suite** | 215 provisional seed items (target: 5,000) | [`benchmarks/datasets/MANIFEST.json`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/datasets/MANIFEST.json) |
 | **Automated Test Suites** | 52 test files (438 test cases across KMP, Android, Python, Website) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Source Snapshot** | Commit `b1791e65` (2026-12-20) | [b1791e65](https://github.com/Rajsitaula/akshar/commit/b1791e656114a8764ba0158e61511b133b149af7) |
+| **Source Snapshot** | Commit `23276d32` (2026-12-21) | [23276d32](https://github.com/Rajsitaula/akshar/commit/23276d323f3b9313e521a6b4a740b08c3f84fb4e) |
 <!-- AKSHAR:GENERATED:END id="home-status" -->
 
 ---
