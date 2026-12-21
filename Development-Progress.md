@@ -30,10 +30,10 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | **Bundled Dictionaries** | 136,940 Nepali (50,000 MPP LGPL-2.1 base + extended headwords, Leipzig CC-BY-4.0 frequencies) + 58,000 English (SCOWL) | [`PROVENANCE.json`](https://github.com/Rajsitaula/akshar/blob/main/app/src/main/assets/ime/dict/ne_NP/PROVENANCE.json) |
 | **Corpus Human-Verified Nepali Words** | 0 / 100,000 target (imported: 50,000) | [`corpus/manifests/catalog.json`](https://github.com/Rajsitaula/akshar/blob/main/corpus/manifests/catalog.json) |
 | **Benchmark Seed Dataset** | 215 / 5,000 target (`seed-v1`, provisional awaiting linguist review) | [`benchmarks/datasets/MANIFEST.json`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/datasets/MANIFEST.json) |
-| **Automated Tests** | 68 test files (574 test cases) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Last Completed `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50846015479) at `f386d318` (2026-12-21) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Tracked Open Issues** | 34 open (7 `release-blocker`, 1 `good first issue`, 2 `help wanted`) | [GitHub Issues](https://github.com/Rajsitaula/akshar/issues) |
-| **Central GitHub Project** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 38 enrolled items) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
+| **Automated Tests** | 68 test files (576 test cases) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Last Completed `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/50847943201) at `f96353b6` (2026-12-21) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Tracked Open Issues** | 35 open (7 `release-blocker`, 1 `good first issue`, 2 `help wanted`) | [GitHub Issues](https://github.com/Rajsitaula/akshar/issues) |
+| **Central GitHub Project** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 39 enrolled items) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
 
 ### GitHub Project Board Snapshot ([Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1))
 
@@ -47,6 +47,7 @@ This page provides an honest, auditable engineering snapshot of **Akshar (अक
 | `Blocked` | 2 |
 | `Done` | 3 |
 | `Deferred` | 4 |
+| `Unassigned` | 1 |
 
 *Note: Project status counts reflect tracked GitHub work items and never replace physical-device QA or human linguistic sign-off.*
 
