@@ -65,21 +65,21 @@ https://play.google.com/store/apps/details?id=org.projectakshar.keyboard *(न�
 ## प्रमाणित रिलिज र सिधा डाउनलोड लिंकहरू
 
 <!-- AKSHAR:GENERATED:START id="installation-releases-ne" -->
-- **न्यूनतम आवश्यकता:** Android 8.0+ (API `26`+), वर्तमान स्रोत संस्करण `0.7.1-alpha.1` (प्रारम्भिक अल्फा - अझै उत्पादन-तयार होइन)।
+- **न्यूनतम आवश्यकता:** Android 8.0+ (API `26`+), वर्तमान स्रोत संस्करण `0.8.0-alpha.1` (प्रारम्भिक अल्फा - अझै उत्पादन-तयार होइन)।
 - **आधिकारिक रिलिज पृष्ठ:** [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) (रिलिज नोट्स: [`CHANGELOG.md`](https://github.com/Rajsitaula/akshar/blob/main/CHANGELOG.md))।
 
-**नवीनतम प्रकाशित प्रि-रिलिज:** [`v0.7.1-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.7.1-alpha.1) (2026-12-21)
+**नवीनतम प्रकाशित प्रि-रिलिज:** [`v0.8.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.8.0-alpha.1) (2026-12-22)
 
 | फाइल | आकार | डाउनलोड |
 | :--- | ---: | :--- |
-| `SHA256SUMS.txt` | 643 B | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/SHA256SUMS.txt) |
-| `SIGNING_CERT_SHA256.txt` | 280 B | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/SIGNING_CERT_SHA256.txt) |
-| `akshar-v0.7.1-alpha.1-full-release.apk` | 10.2 MB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-full-release.apk) |
-| `akshar-v0.7.1-alpha.1-full-release.cdx.json` | 320.8 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-full-release.cdx.json) |
-| `akshar-v0.7.1-alpha.1-offline-release.apk` | 10.1 MB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-offline-release.apk) |
-| `akshar-v0.7.1-alpha.1-offline-release.cdx.json` | 321.4 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-offline-release.cdx.json) |
-| `akshar-v0.7.1-alpha.1-rust.cdx.json` | 30.1 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-rust.cdx.json) |
-| `akshar-v0.7.1-alpha.1-website.cdx.json` | 218.2 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.7.1-alpha.1/akshar-v0.7.1-alpha.1-website.cdx.json) |
+| `SHA256SUMS.txt` | 643 B | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.8.0-alpha.1/SHA256SUMS.txt) |
+| `SIGNING_CERT_SHA256.txt` | 280 B | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.8.0-alpha.1/SIGNING_CERT_SHA256.txt) |
+| `akshar-v0.8.0-alpha.1-full-release.apk` | 11.7 MB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.8.0-alpha.1/akshar-v0.8.0-alpha.1-full-release.apk) |
+| `akshar-v0.8.0-alpha.1-full-release.cdx.json` | 323.5 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.8.0-alpha.1/akshar-v0.8.0-alpha.1-full-release.cdx.json) |
+| `akshar-v0.8.0-alpha.1-offline-release.apk` | 11.7 MB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.8.0-alpha.1/akshar-v0.8.0-alpha.1-offline-release.apk) |
+| `akshar-v0.8.0-alpha.1-offline-release.cdx.json` | 324.1 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.8.0-alpha.1/akshar-v0.8.0-alpha.1-offline-release.cdx.json) |
+| `akshar-v0.8.0-alpha.1-rust.cdx.json` | 30.1 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.8.0-alpha.1/akshar-v0.8.0-alpha.1-rust.cdx.json) |
+| `akshar-v0.8.0-alpha.1-website.cdx.json` | 218.2 KB | [डाउनलोड](https://github.com/Rajsitaula/akshar/releases/download/v0.8.0-alpha.1/akshar-v0.8.0-alpha.1-website.cdx.json) |
 <!-- AKSHAR:GENERATED:END id="installation-releases-ne" -->
 
 ---
@@ -95,7 +95,7 @@ https://play.google.com/store/apps/details?id=org.projectakshar.keyboard *(न�
 
 ### तरिका २: कम्प्युटरबाट `adb` प्रयोग गरेर
 ```bash
-adb install -r akshar-v0.7.1-alpha.1-offline-release.apk
+adb install -r akshar-v0.8.0-alpha.1-offline-release.apk
 ```
 
 ---
@@ -113,7 +113,7 @@ shasum -a 256 -c --ignore-missing SHA256SUMS.txt
 
 ### Windows (PowerShell) मा
 ```powershell
-Get-FileHash .\akshar-v0.7.1-alpha.1-offline-release.apk -Algorithm SHA256
+Get-FileHash .\akshar-v0.8.0-alpha.1-offline-release.apk -Algorithm SHA256
 Get-Content .\SHA256SUMS.txt
 ```
 दुवै SHA-256 मान अक्षरशः मिल्नुपर्छ।
