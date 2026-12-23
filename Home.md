@@ -22,8 +22,8 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 | :--- | :--- | :--- |
 | **Current Version** | `0.8.0-alpha.1` (versionCode `9`, Early Alpha - not yet production-ready) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Latest Published Release** | [`v0.8.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.8.0-alpha.1) (2026-12-22, 8 verified asset(s)) | [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) |
-| **Latest `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/51020058974) at `37880d7f` (2026-12-22) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **GitHub Project Board** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 39 tracked item(s)) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
+| **Latest `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/51257178165) at `34863848` (2026-12-23) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **GitHub Project Board** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 40 tracked item(s)) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
 | **Application ID** | `org.projectakshar.keyboard` (`.debug` suffix on debug builds) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Android Support** | Android 8.0+ (`minSdk` `26`, `targetSdk` `36`, `compileSdk` `36`) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Strict Offline Permissions** | Zero `INTERNET`, zero `RECORD_AUDIO` (`2` manifest permissions) | [`app/src/main/AndroidManifest.xml`](https://github.com/Rajsitaula/akshar/blob/main/app/src/main/AndroidManifest.xml) |
