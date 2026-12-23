@@ -9,7 +9,7 @@ All notable changes to **Akshar (अक्षर)** are tracked canonically in [
 <!-- AKSHAR:GENERATED:START id="changelog-recent" -->
 ### [Unreleased]
 
-See [`CHANGELOG.md`](https://github.com/Rajsitaula/akshar/blob/main/CHANGELOG.md) for complete details.
+- **Nepal public holidays data (BS 2080–2083):** Added `data/holidays/` with Rajpatra-sourced public/government holiday JSON for four BS years (plus schema notes) and a JVM test validating every date against `BikramSambatCalendar`; provenance recorded in `docs/DATA_SOURCES.md`.
 
 ### [0.8.0-alpha.1] - 2026-12-22
 
