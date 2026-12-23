@@ -16,6 +16,7 @@ All notable changes to **Akshar (अक्षर)** are tracked canonically in [
 - **Strict Offline Edition unchanged:** It contains no microphone permission, no audio capture code, no inference runtime, and no voice assets; `tools/sbom/validate_compliance.py` now fails if an offline APK contains an `onnxruntime` library or `assets/voice/`.
 - **Known cost and limits:** ONNX Runtime adds an expected 12.6 MB to the universal Full APK (ARM only, not yet measured on a built APK). Nothing has been measured on Android devices yet; see `benchmarks/reports/shrota-android-evaluation.md`. Docs: `docs/research/SHROTA_ASR_FEASIBILITY.md`, `docs/architecture/VOICE_TYPING.md`, `docs/architecture/VOICE_MODEL_DISTRIBUTION.md`.
 - **Nepal public holidays data (BS 2080–2083):** Added `data/holidays/` with Rajpatra-sourced public/government holiday JSON for four BS years (plus schema notes) and a JVM test validating every date against `BikramSambatCalendar`; provenance recorded in `docs/DATA_SOURCES.md`.
+- **Year picker on the Nepali calendar (`BsMonthCalendar`, PR #94):** Tapping the month title in the keyboard date tool or the in-app calendar now opens a scrollable list of Bikram Sambat years (1970 to 2100), so you can jump straight to a distant year while keeping the same month. The list opens near the current year, works with TalkBack (expand, collapse, selected year), and closes when you tap outside it.
 
 ### [0.8.0-alpha.1] - 2026-12-22
 
