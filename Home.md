@@ -22,7 +22,7 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 | :--- | :--- | :--- |
 | **Current Version** | `0.8.0-alpha.1` (versionCode `9`, Early Alpha - not yet production-ready) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Latest Published Release** | [`v0.8.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.8.0-alpha.1) (2026-12-22, 8 verified asset(s)) | [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) |
-| **Latest `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/51478898341) at `a92b9710` (2026-12-24) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Latest `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/51779490237) at `58561caa` (2026-12-25) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
 | **GitHub Project Board** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 40 tracked item(s)) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
 | **Application ID** | `org.projectakshar.keyboard` (`.debug` suffix on debug builds) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Android Support** | Android 8.0+ (`minSdk` `26`, `targetSdk` `36`, `compileSdk` `36`) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
@@ -30,8 +30,8 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 | **Bundled Offline Dictionaries** | <!--lex:entries-->165,474<!--/lex--> Nepali entries (<!--lex:from-hunspell-->49,931<!--/lex--> from the MPP Hunspell dictionary, LGPL-2.1-only; <!--lex:from-own-lists-->303<!--/lex--> from the project's own lists; <!--lex:from-admitted-->115,240<!--/lex--> admitted on the evidence of open sources; sources and licences of the parts: [Lexicon provenance](https://github.com/Rajsitaula/akshar/blob/main/docs/LEXICON_PROVENANCE.md)) + 58,000 English words (SCOWL Permissive) | [`PROVENANCE.json`](https://github.com/Rajsitaula/akshar/blob/main/app/src/main/assets/ime/dict/ne_NP/PROVENANCE.json) |
 | **Shared KMP Engine API** | 50 public declarations (`JVM` + `NepaliLinguisticsKit` XCFramework) | [`core/nepali-linguistics/build.gradle.kts`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/build.gradle.kts) |
 | **Benchmark Seed Suite** | 215 provisional seed items (target: 5,000) | [`benchmarks/datasets/MANIFEST.json`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/datasets/MANIFEST.json) |
-| **Automated Test Suites** | 144 test files (1,537 test cases across KMP, Android, Python, Website) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Source Snapshot** | Commit `58561caa` (2026-12-25) | [58561caa](https://github.com/Rajsitaula/akshar/commit/58561caa82fbe30d4b1e1fc48d512ad499674961) |
+| **Automated Test Suites** | 146 test files (1,559 test cases across KMP, Android, Python, Website) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Source Snapshot** | Commit `6e13f174` (2026-12-25) | [6e13f174](https://github.com/Rajsitaula/akshar/commit/6e13f1746b6a370016a25148399bd8c40d21fda1) |
 <!-- AKSHAR:GENERATED:END id="home-status" -->
 
 ---
