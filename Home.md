@@ -20,9 +20,9 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 <!-- AKSHAR:GENERATED:START id="home-status" -->
 | Metric | Current Verified Value | Source |
 | :--- | :--- | :--- |
-| **Current Version** | `0.8.0-alpha.1` (versionCode `9`, Early Alpha - not yet production-ready) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
+| **Current Version** | `0.9.0-alpha.1` (versionCode `10`, Early Alpha - not yet production-ready) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Latest Published Release** | [`v0.8.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.8.0-alpha.1) (2026-12-22, 8 verified asset(s)) | [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) |
-| **Latest `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/51787913710) at `a14b762d` (2026-12-25) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
+| **Latest `Akshar CI` (`main`)** | [`success`](https://github.com/Rajsitaula/akshar/actions/runs/51800857655) at `7c5792df` (2026-12-25) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
 | **GitHub Project Board** | [Akshar - Development & Ecosystem](https://github.com/users/Rajsitaula/projects/1) (Public, 40 tracked item(s)) | [`PROJECT_MANAGEMENT.md`](https://github.com/Rajsitaula/akshar/blob/main/docs/PROJECT_MANAGEMENT.md) |
 | **Application ID** | `org.projectakshar.keyboard` (`.debug` suffix on debug builds) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **Android Support** | Android 8.0+ (`minSdk` `26`, `targetSdk` `36`, `compileSdk` `36`) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
@@ -31,7 +31,7 @@ Welcome to the official wiki of **Akshar (अक्षर)** - an independent, c
 | **Shared KMP Engine API** | 51 public declarations (`JVM` + `NepaliLinguisticsKit` XCFramework) | [`core/nepali-linguistics/build.gradle.kts`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/build.gradle.kts) |
 | **Benchmark Seed Suite** | 215 provisional seed items (target: 5,000) | [`benchmarks/datasets/MANIFEST.json`](https://github.com/Rajsitaula/akshar/blob/main/benchmarks/datasets/MANIFEST.json) |
 | **Automated Test Suites** | 153 test files (1,653 test cases across KMP, Android, Python, Website) | [`Akshar CI`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/android.yml) |
-| **Source Snapshot** | Commit `7c5792df` (2026-12-25) | [7c5792df](https://github.com/Rajsitaula/akshar/commit/7c5792df8e00de4d5b12133791c66246d06dcc5f) |
+| **Source Snapshot** | Commit `78358154` (2026-12-25) | [78358154](https://github.com/Rajsitaula/akshar/commit/783581547e05903cb9aaf61f7a8a3800f1ee8440) |
 <!-- AKSHAR:GENERATED:END id="home-status" -->
 
 ---

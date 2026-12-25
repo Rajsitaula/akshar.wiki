@@ -24,7 +24,7 @@
 <!-- AKSHAR:GENERATED:START id="home-status-ne" -->
 | विवरण | प्रमाणित वर्तमान अवस्था | स्रोत |
 | :--- | :--- | :--- |
-| **हालको संस्करण** | `0.8.0-alpha.1` (प्रारम्भिक अल्फा - अझै उत्पादन-तयार होइन) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
+| **हालको संस्करण** | `0.9.0-alpha.1` (प्रारम्भिक अल्फा - अझै उत्पादन-तयार होइन) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **एप्लिकेसन आईडी** | `org.projectakshar.keyboard` (डिबग बिल्डमा `.debug`) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **एन्ड्रोइड समर्थन** | Android 8.0+ (`minSdk` `26`, `targetSdk` `36`) | [`gradle.properties`](https://github.com/Rajsitaula/akshar/blob/main/gradle.properties) |
 | **कठोर अफलाइन अनुमति** | `INTERNET` र `RECORD_AUDIO` शून्य (2 अनुमति मात्र) | [`app/src/main/AndroidManifest.xml`](https://github.com/Rajsitaula/akshar/blob/main/app/src/main/AndroidManifest.xml) |
