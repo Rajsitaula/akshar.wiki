@@ -24,7 +24,7 @@ Akshar Keyboard is distributed through **Google Play Closed Testing** (Offline C
 
 ## Option 1: Install via Google Play Closed Testing (Offline Complete Edition)
 
-From `v0.9.0-alpha.1` on, Google Play distributes Akshar's **Offline Complete Edition** (`org.projectakshar.keyboard`, zero `INTERNET` permission; `RECORD_AUDIO` only for on-device Nepali voice typing after you tap the microphone key). Play builds up to `v0.8.0-alpha.1` were the Strict Offline Edition. The Play update is uploaded by the maintainer after the GitHub release, so it can reach testers later than the direct APKs. If you want no microphone permission at all, install the Strict Offline APK from GitHub Releases or from the Akshar F-Droid repository instead.
+From `v0.9.0-alpha.1` on, Google Play distributes Akshar's **Offline Complete Edition** (`org.projectakshar.keyboard`, zero `INTERNET` permission; `RECORD_AUDIO` for on-device Shrota Nepali and Android on-device English voice typing after you tap the microphone key, with zero cloud fallback). Play builds up to `v0.8.0-alpha.1` were the Strict Offline Edition. The Play update is uploaded by the maintainer after the GitHub release, so it can reach testers later than the direct APKs. If you want no microphone permission at all, install the Strict Offline APK from GitHub Releases or from the Akshar F-Droid repository instead.
 
 1. **Fill out the tester signup form first:** https://forms.gle/YvtEwjhJ9dVjb53t5
 2. **Wait briefly** while the maintainer adds your email address to the Google Play tester allowlist.
@@ -50,13 +50,14 @@ Akshar builds three Android flavors from the same open-source codebase ([ADR-000
 | **Handwriting, Text Editing, BS Date, Preeti Tools** | Included (100% Offline) | Included (100% Offline) | Included (100% Offline) |
 | **Neural Romanized Nepali Transliteration** *(experimental, on by default)* | Included: ONNX Runtime and a transliteration model run on the device | Included | Included |
 | **Emoji Studio** *(experimental)* | Included | Included | Included |
-| **On-Device Nepali Voice Typing** *(experimental, bundled Shrota model)* | Not included *(no speech model; the app cannot open the microphone)* | Included *(explicit tap-to-speak; blocked in password fields)* | Included *(explicit tap-to-speak; blocked in password fields)* |
-| **Voice Typing Through the Android Speech Service** *(English, and Nepali by choice)* | Not included | Not included | Included *(the speech service is a separate app with its own privacy terms)* |
+| **On-Device Nepali Voice Typing** *(experimental, bundled Shrota model)* | Not included *(no speech model; the app cannot open the microphone)* | Included *(all Nepali layouts incl. Romanized; explicit tap-to-speak; blocked in password fields)* | Included *(explicit tap-to-speak; blocked in password fields)* |
+| **On-Device English Voice Typing** *(Android built-in on-device recognizer, API 31+)* | Not included | Included *(English layouts only; zero cloud fallback)* | Included |
+| **Consented Android System Speech Fallback** *(optional cloud-capable default service)* | Not included | Not included | Included *(explicit one-time user consent required)* |
 | **Ads, Telemetry, Accounts** | **Zero** | **Zero** | **Zero** |
 | **Where to Get It** | GitHub Releases, Akshar F-Droid repository | GitHub Releases, Google Play Closed Testing | GitHub Releases |
 
 > [!TIP]
-> **Which should I pick?** Choose the **Strict Offline Edition** if you want manifest proof that the keyboard can never access the internet or the microphone. Choose the **Offline Complete Edition** if you want to dictate Nepali with recognition on the phone itself. Choose the **Full Edition** if you also want voice typing through your Android system's speech service. Core typing is 100% offline in all three editions.
+> **Which should I pick?** Choose the **Strict Offline Edition** if you want manifest proof that the keyboard can never access the internet or the microphone. Choose the **Offline Complete Edition** if you want on-device Nepali (Shrota) and English (Android on-device) voice typing with zero cloud fallback. Choose the **Full Edition** if you also want optional consented Android system speech fallback. Core typing is 100% offline in all three editions.
 
 > [!NOTE]
 > Nothing in `v0.9.0-alpha.1` has been tested on a physical device by the project yet. Voice typing, neural transliteration and Emoji Studio are experimental.
@@ -66,27 +67,27 @@ Akshar builds three Android flavors from the same open-source codebase ([ADR-000
 ## Verified Releases & Direct Downloads
 
 <!-- AKSHAR:GENERATED:START id="installation-releases" -->
-- **Minimum Android Version:** Android 8.0+ (`minSdk` `26`) · Current repository version: `0.9.0-alpha.1` *(Early Alpha - not yet production-ready)*.
+- **Minimum Android Version:** Android 8.0+ (`minSdk` `26`) · Current repository version: `0.9.0-alpha.2` *(Early Alpha - not yet production-ready)*.
 - **Official Releases Page:** [GitHub Releases](https://github.com/Rajsitaula/akshar/releases) · Release workflow: [`.github/workflows/release.yml`](https://github.com/Rajsitaula/akshar/blob/main/.github/workflows/release.yml).
 
-**Latest Published Pre-Release:** [`v0.9.0-alpha.1`](https://github.com/Rajsitaula/akshar/releases/tag/v0.9.0-alpha.1) (2026-12-25)
+**Latest Published Pre-Release:** [`v0.9.0-alpha.2`](https://github.com/Rajsitaula/akshar/releases/tag/v0.9.0-alpha.2) (2026-12-26)
 
 | Verified Asset | Size | Direct Download |
 | :--- | ---: | :--- |
-| `ASSET_PROVENANCE.json` | 34.4 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/ASSET_PROVENANCE.json) |
-| `BUILD_PROVENANCE.txt` | 760 B | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/BUILD_PROVENANCE.txt) |
-| `NOTICE.txt` | 13.7 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/NOTICE.txt) |
-| `SHA256SUMS.txt` | 1.2 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/SHA256SUMS.txt) |
-| `SIGNING_CERT_SHA256.txt` | 280 B | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/SIGNING_CERT_SHA256.txt) |
-| `THIRD_PARTY_NOTICES.md` | 36.6 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/THIRD_PARTY_NOTICES.md) |
-| `akshar-v0.9.0-alpha.1-full-release.cdx.json` | 384.7 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/akshar-v0.9.0-alpha.1-full-release.cdx.json) |
-| `akshar-v0.9.0-alpha.1-full.apk` | 59.7 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/akshar-v0.9.0-alpha.1-full.apk) |
-| `akshar-v0.9.0-alpha.1-offline-complete.apk` | 59.7 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/akshar-v0.9.0-alpha.1-offline-complete.apk) |
-| `akshar-v0.9.0-alpha.1-offline-release.cdx.json` | 378.3 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/akshar-v0.9.0-alpha.1-offline-release.cdx.json) |
-| `akshar-v0.9.0-alpha.1-offline.apk` | 30.0 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/akshar-v0.9.0-alpha.1-offline.apk) |
-| `akshar-v0.9.0-alpha.1-rust.cdx.json` | 30.1 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/akshar-v0.9.0-alpha.1-rust.cdx.json) |
-| `akshar-v0.9.0-alpha.1-voice-release.cdx.json` | 385.0 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/akshar-v0.9.0-alpha.1-voice-release.cdx.json) |
-| `akshar-v0.9.0-alpha.1-website.cdx.json` | 218.2 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.1/akshar-v0.9.0-alpha.1-website.cdx.json) |
+| `ASSET_PROVENANCE.json` | 34.4 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/ASSET_PROVENANCE.json) |
+| `BUILD_PROVENANCE.txt` | 760 B | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/BUILD_PROVENANCE.txt) |
+| `NOTICE.txt` | 13.7 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/NOTICE.txt) |
+| `SHA256SUMS.txt` | 1.2 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/SHA256SUMS.txt) |
+| `SIGNING_CERT_SHA256.txt` | 280 B | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/SIGNING_CERT_SHA256.txt) |
+| `THIRD_PARTY_NOTICES.md` | 36.6 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/THIRD_PARTY_NOTICES.md) |
+| `akshar-v0.9.0-alpha.2-full-release.cdx.json` | 384.7 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/akshar-v0.9.0-alpha.2-full-release.cdx.json) |
+| `akshar-v0.9.0-alpha.2-full.apk` | 59.7 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/akshar-v0.9.0-alpha.2-full.apk) |
+| `akshar-v0.9.0-alpha.2-offline-complete.apk` | 59.7 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/akshar-v0.9.0-alpha.2-offline-complete.apk) |
+| `akshar-v0.9.0-alpha.2-offline-release.cdx.json` | 378.3 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/akshar-v0.9.0-alpha.2-offline-release.cdx.json) |
+| `akshar-v0.9.0-alpha.2-offline.apk` | 30.0 MB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/akshar-v0.9.0-alpha.2-offline.apk) |
+| `akshar-v0.9.0-alpha.2-rust.cdx.json` | 30.1 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/akshar-v0.9.0-alpha.2-rust.cdx.json) |
+| `akshar-v0.9.0-alpha.2-voice-release.cdx.json` | 385.0 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/akshar-v0.9.0-alpha.2-voice-release.cdx.json) |
+| `akshar-v0.9.0-alpha.2-website.cdx.json` | 218.2 KB | [Download](https://github.com/Rajsitaula/akshar/releases/download/v0.9.0-alpha.2/akshar-v0.9.0-alpha.2-website.cdx.json) |
 <!-- AKSHAR:GENERATED:END id="installation-releases" -->
 
 ---
