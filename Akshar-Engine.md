@@ -37,7 +37,7 @@ Passing `-Pakshar.kmpOnly=true` to Gradle builds and tests `:core:nepali-linguis
 - **Module:** `:core:nepali-linguistics` ([`core/nepali-linguistics/build.gradle.kts`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/build.gradle.kts))
 - **JVM Target:** `JVM_11`
 - **Apple XCFramework:** `NepaliLinguisticsKit.xcframework` (`isStatic = true`), targets: `iosArm64`, `iosSimulatorArm64`, `iosX64`
-- **Public API Count:** 55 top-level declarations in `org.akshar.linguistics`
+- **Public API Count:** 56 top-level declarations in `org.akshar.linguistics`
 
 | Declaration | Kind | Source File | Summary |
 | :--- | :--- | :--- | :--- |
@@ -90,6 +90,7 @@ Passing `-Pakshar.kmpOnly=true` to Gradle builds and tests `:core:nepali-linguis
 | `TransliterationMode` | `enum class` | [`NikitInspiredEnhancements.kt`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/src/commonMain/kotlin/org/akshar/linguistics/NikitInspiredEnhancements.kt) | Typing language mode for Romanized Nepali transliteration. |
 | `TransliterationEnhancementConfig` | `data class` | [`NikitInspiredEnhancements.kt`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/src/commonMain/kotlin/org/akshar/linguistics/NikitInspiredEnhancements.kt) | Feature-flagged configuration for opt-in Architecture A (model-free) transliteration enhancements derived from the NikitHamal/translitera... |
 | `PersonalizationNormalizer` | `object` | [`PersonalizationNormalizer.kt`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/src/commonMain/kotlin/org/akshar/linguistics/PersonalizationNormalizer.kt) | Pure Kotlin Multiplatform canonicalization helpers for on-device personalization. |
+| `PreetiHalfShiftKeyMapper` | `object` | [`PreetiHalfShiftKeyMapper.kt`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/src/commonMain/kotlin/org/akshar/linguistics/PreetiHalfShiftKeyMapper.kt) | Authoritative 47-key physical (US-QWERTY) mapper for Akshar's **Preeti Half-Shift** layout (`nepali_bakaman_preeti`), matching `specs/lay... |
 | `PreetiUnicodeConverter` | `object` | [`PreetiUnicodeConverter.kt`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/src/commonMain/kotlin/org/akshar/linguistics/PreetiUnicodeConverter.kt) | Clean-room converter between legacy **Preeti** font text (ASCII codes rendered as Nepali glyphs) and standard Nepali Unicode. |
 | `RomanizedNepaliTransliterator` | `class` | [`RomanizedNepaliTransliterator.kt`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/src/commonMain/kotlin/org/akshar/linguistics/RomanizedNepaliTransliterator.kt) | Hybrid Romanized-Nepali to Devanagari transliterator. |
 | `RomanizedSentenceTransliterator` | `class` | [`RomanizedSentenceTransliterator.kt`](https://github.com/Rajsitaula/akshar/blob/main/core/nepali-linguistics/src/commonMain/kotlin/org/akshar/linguistics/RomanizedSentenceTransliterator.kt) | Transliterates running Romanized text word by word, the way the keyboard does when every word is followed by a space: each word is asked... |
